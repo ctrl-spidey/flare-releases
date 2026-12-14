@@ -1,13 +1,13 @@
 {
-  "versionName": "1.0.12",
-  "versionCode": 12,
-  "buildSeq": 12,
-  "commitSha": "c15eef6",
-  "publishedAt": "2026-12-14T07:10:22Z",
-  "title": "Flare v1.0.12",
+  "versionName": "1.0.13",
+  "versionCode": 13,
+  "buildSeq": 13,
+  "commitSha": "eed3811",
+  "publishedAt": "2026-12-14T14:26:20Z",
+  "title": "Flare v1.0.13",
   "changelog": [
-    "Fix release workflow step condition and setup-gradle"
+    "Add premium offline downloads mode, no-internet modal, and auto-reconnect feed refresh"
   ],
-  "apkUrl": "https://github.com/ctrl-spidey/flare-releases/releases/download/build-12/Flare-update.apk",
-  "releaseUrl": "https://github.com/ctrl-spidey/flare-releases/releases/tag/build-12"
+  "apkUrl": "https://github.com/ctrl-spidey/flare-releases/releases/download/build-13/Flare-update.apk",
+  "releaseUrl": "https://github.com/ctrl-spidey/flare-releases/releases/tag/build-13"
 }
