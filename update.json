@@ -1,13 +1,13 @@
 {
-  "versionName": "1.0.13",
-  "versionCode": 13,
-  "buildSeq": 13,
-  "commitSha": "eed3811",
-  "publishedAt": "2026-12-14T14:26:20Z",
-  "title": "Flare v1.0.13",
+  "versionName": "1.0.14",
+  "versionCode": 14,
+  "buildSeq": 14,
+  "commitSha": "77b6fad",
+  "publishedAt": "2026-12-14T14:49:35Z",
+  "title": "Flare v1.0.14",
   "changelog": [
-    "Add premium offline downloads mode, no-internet modal, and auto-reconnect feed refresh"
+    "Add multi-quality live cricket matches, verified broadcast channels & HLS variant picker in Sports Mode"
   ],
-  "apkUrl": "https://github.com/ctrl-spidey/flare-releases/releases/download/build-13/Flare-update.apk",
-  "releaseUrl": "https://github.com/ctrl-spidey/flare-releases/releases/tag/build-13"
+  "apkUrl": "https://github.com/ctrl-spidey/flare-releases/releases/download/build-14/Flare-update.apk",
+  "releaseUrl": "https://github.com/ctrl-spidey/flare-releases/releases/tag/build-14"
 }
