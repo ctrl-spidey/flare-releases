@@ -1,13 +1,13 @@
 {
-  "versionName": "1.0.14",
-  "versionCode": 14,
-  "buildSeq": 14,
-  "commitSha": "77b6fad",
-  "publishedAt": "2026-12-14T14:49:35Z",
-  "title": "Flare v1.0.14",
+  "versionName": "1.0.15",
+  "versionCode": 15,
+  "buildSeq": 15,
+  "commitSha": "80f91d0",
+  "publishedAt": "2026-12-16T07:58:08Z",
+  "title": "Flare v1.0.15",
   "changelog": [
-    "Add multi-quality live cricket matches, verified broadcast channels & HLS variant picker in Sports Mode"
+    "Add Ad-Free Willow & Star Sports ClearKey DASH, Smart Auto/Debrid 4K sources, and Release-signed OTA updates"
   ],
-  "apkUrl": "https://github.com/ctrl-spidey/flare-releases/releases/download/build-14/Flare-update.apk",
-  "releaseUrl": "https://github.com/ctrl-spidey/flare-releases/releases/tag/build-14"
+  "apkUrl": "https://github.com/ctrl-spidey/flare-releases/releases/download/build-15/Flare-update.apk",
+  "releaseUrl": "https://github.com/ctrl-spidey/flare-releases/releases/tag/build-15"
 }
